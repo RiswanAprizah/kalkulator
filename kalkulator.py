@@ -22,9 +22,14 @@ def bagi(a, b):
     return a / b
 
 
+def maksimum(a, b):
+    return a if a >= b else b
+
+
 if __name__ == "__main__":
     print("KALKULATOR SEDERHANA")
     print(format_hasil("+", 2, 3, tambah(2, 3)))
     print(format_hasil("-", 7, 4, kurang(7, 4)))
     print(format_hasil("x", 6, 7, kali(6, 7)))
     print(format_hasil(":", 8, 2, bagi(8, 2)))
+    print(format_hasil("max", 9, 4, maksimum(9, 4)))
