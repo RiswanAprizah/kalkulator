@@ -1,6 +1,6 @@
 # kalkulator.py - Kalkulator sederhana
 # Mengatur format keluaran melalui modul utilitas.
-from utilitas import format_hasil, pangkat
+from utilitas import format_hasil, pangkat, modulus
 
 
 def tambah(a, b):
@@ -30,9 +30,6 @@ def akar(a):
         return "Error: akar bilangan negatif"
     return round(a ** 0.5, 2)
 
-
-print(format_hasil("%", 17, 5, modulus(17, 5)))
-print("akar 16 =", akar(16))
 if __name__ == "__main__":
     print("Kalkulator Sederhana")
     print(format_hasil("+", 2, 3, tambah(2, 3)))
