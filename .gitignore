@@ -1,0 +1,13 @@
+# File hasil kompilasi Python
+__pycache__/
+*.pyc
+
+# File log
+*.log
+
+# File sementara
+*.tmp
+venv/
+
+# File rahasia (jangan pernah di-commit)
+*.env
