@@ -1,8 +1,10 @@
 # kalkulator.py - Kalkulator sederhana
+# Mengatur format keluaran melalui modul utilitas.
 from utilitas import format_hasil
 
 
 def tambah(a, b):
+    # Menjumlahkan dua bilangan numerik.
     return a + b
 
 
